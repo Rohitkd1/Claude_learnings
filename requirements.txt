@@ -1,0 +1,51 @@
+# ============================================================
+# SDET Interview Prep - Python Dependencies
+# Python 3.10+ required
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# --- Selenium ---
+selenium==4.18.1                # Selenium 4.x with Selenium Manager (no manual driver)
+webdriver-manager==4.0.1        # Alternative driver manager (for reference/fallback)
+
+# --- pytest ecosystem ---
+pytest==8.1.1
+pytest-xdist==3.5.0             # Parallel test execution
+pytest-html==4.1.1              # HTML reports
+pytest-rerunfailures==14.0      # Retry flaky tests
+pytest-timeout==2.3.1           # Per-test timeouts
+pytest-mock==3.14.0             # Mocking support
+allure-pytest==2.13.5           # Allure reporting integration
+
+# --- REST API testing ---
+requests==2.31.0
+httpx==0.27.0                   # Async HTTP client (modern alternative to requests)
+responses==0.25.0               # Mock requests library
+respx==0.21.1                   # Mock httpx library
+
+# --- JSON Schema validation ---
+jsonschema==4.21.1
+fastjsonschema==2.19.1          # Faster alternative schema validator
+
+# --- Contract testing ---
+pact-python==2.2.1              # Pact consumer-driven contract testing
+
+# --- Authentication / Security ---
+PyJWT==2.8.0                    # JWT encode/decode
+cryptography==42.0.5            # Required by PyJWT for RS256 signing
+oauthlib==3.2.2                 # OAuth 1/2 utilities
+requests-oauthlib==2.0.0        # OAuth for requests sessions
+
+# --- Utilities ---
+faker==24.3.0                   # Generate realistic test data
+python-dotenv==1.0.1            # Load .env files for config
+tenacity==8.2.3                 # Retry logic with backoff
+urllib3==2.2.1                  # HTTP client (used by requests internally)
+
+# --- Performance testing (lightweight) ---
+locust==2.23.1                  # Load testing tool
+
+# --- Linting / formatting (dev) ---
+ruff==0.4.2                     # Fast Python linter
+black==24.3.0                   # Code formatter
+mypy==1.9.0                     # Static type checker

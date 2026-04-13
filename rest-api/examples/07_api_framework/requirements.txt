@@ -1,0 +1,17 @@
+# API Framework mini-framework dependencies
+# Install: pip install -r requirements.txt
+
+# HTTP client
+requests==2.31.0
+
+# Test runner
+pytest==8.1.1
+
+# HTTP mocking (for tests without a real server)
+responses==0.25.0
+
+# JSON Schema validation
+jsonschema==4.21.1
+
+# Fake data generation
+faker==24.3.0
